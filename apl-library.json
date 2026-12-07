@@ -1,0 +1,20 @@
+{
+  "name": "betterproto2_compiler",
+  "package": "betterproto2_compiler",
+  "version": "1.0.0",
+  "title": "مكتبة betterproto2_compiler — مكتبة betterproto2_compiler للغة APL للغة APL",
+  "description": "مكتبة betterproto2_compiler للغة APL. كلمات عربية للغة APL تلف حزمة betterproto2_compiler.",
+  "entry": "betterproto2_compiler_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "betterproto2_compiler"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "betterproto2_compiler"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-betterproto2_compiler"
+}
