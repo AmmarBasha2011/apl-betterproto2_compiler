@@ -3,7 +3,7 @@
  "package": "betterproto2_compiler",
  "version": "1.0.0",
  "title": "مكتبة betterproto2_compiler للغة APL",
- "description": "مكتبة betterproto2_compiler للغة APL. كلمات عربية للغة APL تلف حزمة betterproto2_compiler.",
+ "description": "مترجم روابط Protobuf بأسماء عربية: قراءة الخدمات والأنواع واجتياز المخطط.",
  "entry": "betterproto2_compiler_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
